@@ -1,84 +1,6 @@
 <template>
   <div class="space-y-4 pt-1 select-none">
-    <!-- SVG ClipPath Definitions: 6 UNIQUE ORGANIC SHAPES (Image 2 Style) -->
-    <svg width="0" height="0" class="absolute pointer-events-none" aria-hidden="true">
-      <defs>
-        <!-- Shape 1: Wavy Cloud (Spaghetti in Image 2) -->
-        <clipPath id="shape-cloud" clipPathUnits="objectBoundingBox">
-          <path d="M 0.5 0.05 
-                   C 0.65 0.02, 0.78 0.1, 0.88 0.22 
-                   C 0.98 0.35, 0.98 0.55, 0.92 0.7 
-                   C 0.86 0.85, 0.72 0.96, 0.55 0.98 
-                   C 0.38 1.0, 0.2 0.94, 0.1 0.8 
-                   C 0.0 0.66, 0.0 0.45, 0.08 0.3 
-                   C 0.16 0.15, 0.32 0.08, 0.5 0.05 Z" />
-        </clipPath>
-
-        <!-- Shape 2: 8-Point Star Flower (Lasagna in Image 2) -->
-        <clipPath id="shape-star8" clipPathUnits="objectBoundingBox">
-          <path d="M 0.5 0 
-                   C 0.58 0, 0.65 0.08, 0.72 0.08 
-                   C 0.79 0.08, 0.86 0.01, 0.92 0.08 
-                   C 0.98 0.14, 0.92 0.21, 0.92 0.28 
-                   C 0.92 0.35, 1 0.42, 1 0.5 
-                   C 1 0.58, 0.92 0.65, 0.92 0.72 
-                   C 0.92 0.79, 0.98 0.86, 0.92 0.92 
-                   C 0.86 0.98, 0.79 0.92, 0.72 0.92 
-                   C 0.65 0.92, 0.58 1, 0.5 1 
-                   C 0.42 1, 0.35 0.92, 0.28 0.92 
-                   C 0.21 0.92, 0.14 0.98, 0.08 0.92 
-                   C 0.01 0.86, 0.08 0.79, 0.08 0.72 
-                   C 0.08 0.65, 0 0.58, 0 0.5 
-                   C 0 0.42, 0.08 0.35, 0.08 0.28 
-                   C 0.08 0.21, 0.01 0.14, 0.08 0.08 
-                   C 0.14 0.01, 0.21 0.08, 0.28 0.08 
-                   C 0.35 0.08, 0.42 0, 0.5 0 Z" />
-        </clipPath>
-
-        <!-- Shape 3: Curvy 4-Lobe Clover (Risotto in Image 2) -->
-        <clipPath id="shape-clover" clipPathUnits="objectBoundingBox">
-          <path d="M 0.5 0.12 
-                   C 0.62 0.02, 0.76 0.02, 0.86 0.12 
-                   C 0.98 0.24, 0.98 0.38, 0.88 0.5 
-                   C 0.98 0.62, 0.98 0.76, 0.86 0.88 
-                   C 0.76 0.98, 0.62 0.98, 0.5 0.88 
-                   C 0.38 0.98, 0.24 0.98, 0.14 0.88 
-                   C 0.02 0.76, 0.02 0.62, 0.12 0.5 
-                   C 0.02 0.38, 0.02 0.24, 0.14 0.12 
-                   C 0.24 0.02, 0.38 0.02, 0.5 0.12 Z" />
-        </clipPath>
-
-        <!-- Shape 4: Moorish Pointed Quatrefoil Arch (Minestrone in Image 2) -->
-        <clipPath id="shape-quatrefoil" clipPathUnits="objectBoundingBox">
-          <path d="M 0.5 0 
-                   C 0.65 0.05, 0.75 0.15, 0.75 0.3 
-                   C 0.85 0.25, 0.95 0.35, 1 0.5 
-                   C 0.95 0.65, 0.85 0.75, 0.75 0.7 
-                   C 0.75 0.85, 0.65 0.95, 0.5 1 
-                   C 0.35 0.95, 0.25 0.85, 0.25 0.7 
-                   C 0.15 0.75, 0.05 0.65, 0 0.5 
-                   C 0.05 0.35, 0.15 0.25, 0.25 0.3 
-                   C 0.25 0.15, 0.35 0.05, 0.5 0 Z" />
-        </clipPath>
-
-        <!-- Shape 5: 12-Point Spiky Sunburst Star (Arancini in Image 2) -->
-        <clipPath id="shape-sunburst" clipPathUnits="objectBoundingBox">
-          <path d="M 0.5 0 L 0.58 0.12 L 0.71 0.05 L 0.75 0.2 L 0.9 0.18 L 0.88 0.33 L 1 0.38 L 0.93 0.52 L 1 0.62 L 0.88 0.68 L 0.9 0.82 L 0.75 0.8 L 0.71 0.95 L 0.58 0.88 L 0.5 1 L 0.42 0.88 L 0.29 0.95 L 0.25 0.8 L 0.1 0.82 L 0.12 0.68 L 0 0.62 L 0.07 0.52 L 0 0.38 L 0.12 0.33 L 0.1 0.18 L 0.25 0.2 L 0.29 0.05 L 0.42 0.12 Z" />
-        </clipPath>
-
-        <!-- Shape 6: Soft Organic Tulip Wave -->
-        <clipPath id="shape-tulip" clipPathUnits="objectBoundingBox">
-          <path d="M 0.5 0.08 
-                   C 0.7 0.02, 0.88 0.12, 0.94 0.3 
-                   C 1.0 0.48, 0.94 0.7, 0.82 0.84 
-                   C 0.7 0.98, 0.5 1.0, 0.32 0.94 
-                   C 0.15 0.88, 0.04 0.72, 0.02 0.52 
-                   C 0.0 0.32, 0.12 0.14, 0.3 0.08 Z" />
-        </clipPath>
-      </defs>
-    </svg>
-
-    <!-- Top Headline & Filter Bar (Matching Image 2 Top: "Cravings On Speed Dial" + "Filters" pill) -->
+    <!-- Top Headline & Filter Bar -->
     <div class="flex items-center justify-between gap-3 px-1 pt-1 pb-1">
       <div>
         <h1 class="font-serif font-black text-2xl sm:text-3xl text-stone-950 tracking-tight leading-tight">
@@ -121,41 +43,51 @@
       </div>
     </div>
 
-    <!-- STAGGERED 2-COLUMN MASONRY GRID (Right Column Offset Downwards, Different Cutout Shapes - Image 2 Style!) -->
-    <div class="grid grid-cols-2 gap-3.5 sm:gap-4.5 items-start">
-      <!-- COLUMN 1 (Left Column - Normal Baseline) -->
-      <div class="flex flex-col gap-3.5 sm:gap-4.5">
+    <!-- STAGGERED 2-COLUMN MASONRY GRID (Pop-Out 3D Culinary Art Floating Off Screen) -->
+    <div class="grid grid-cols-2 gap-4 sm:gap-5 items-start pt-5 sm:pt-7">
+      <!-- COLUMN 1 (Left Column) -->
+      <div class="flex flex-col gap-8 sm:gap-10">
         <div
-          v-for="cat in leftColCategories"
+          v-for="(cat, idx) in leftColCategories"
           :key="cat.id"
           @click="handleSelect(cat.id)"
-          class="relative cursor-pointer select-none rounded-[2rem] p-3.5 sm:p-5 flex flex-col justify-between transition-all duration-300 active:scale-95 shadow-md hover:shadow-xl hover:-translate-y-1 overflow-hidden"
+          class="group relative cursor-pointer select-none rounded-[2rem] p-3.5 sm:p-5 flex flex-col justify-between transition-all duration-300 active:scale-95 shadow-lg hover:shadow-2xl hover:-translate-y-1.5"
           :class="getCardStyle(cat.id).bgClass"
         >
-          <!-- Subtle Radial Glow Behind Food -->
-          <div class="absolute top-8 left-1/2 -translate-x-1/2 w-32 h-32 rounded-full bg-white/20 blur-xl pointer-events-none"></div>
+          <!-- Clipped Inner Background Layer (Keeps Brush Splash & Highlight Inside Rounded Card) -->
+          <div class="absolute inset-0 rounded-[2rem] overflow-hidden pointer-events-none">
+            <svg
+              viewBox="0 0 220 140"
+              class="absolute top-1 left-1/2 -translate-x-1/2 w-[96%] h-40 sm:h-48 opacity-25 transition-transform duration-500 group-hover:scale-105"
+              aria-hidden="true"
+            >
+              <path
+                :d="getBrushSplashPath(idx)"
+                fill="currentColor"
+                class="text-white"
+              />
+            </svg>
+            <div class="absolute inset-0 rounded-[2rem] ring-1 ring-inset ring-white/25"></div>
+          </div>
 
-          <!-- Top: Large 4K Dish with UNIQUE ORGANIC SHAPE -->
-          <div class="relative w-full flex items-center justify-center pt-2 pb-3">
-            <div class="relative w-36 h-36 sm:w-44 sm:h-44 drop-shadow-xl transition-transform duration-500 hover:scale-105">
-              <div 
-                class="w-full h-full bg-stone-900/20 p-1"
-                :style="{ clipPath: getCategoryShape(cat.id) }"
-              >
-                <img
-                  :src="cat.heroImage"
-                  :alt="cat.name"
-                  class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-700"
-                  loading="eager"
-                  decoding="async"
-                  fetchpriority="high"
-                />
-              </div>
+          <!-- Top: Large Pop-Out No-Background 3D Dish Floating Off Screen -->
+          <div class="relative z-20 w-full flex flex-col items-center justify-center -mt-9 sm:-mt-12 pb-1.5">
+            <div class="relative w-40 h-40 sm:w-52 sm:h-52 flex items-center justify-center transition-transform duration-500 ease-out group-hover:-translate-y-2.5 group-hover:scale-110 group-hover:-rotate-2">
+              <img
+                :src="cat.heroImage"
+                :alt="cat.name"
+                class="food-3d-pop w-full h-full object-contain"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              />
             </div>
+            <!-- Deep Grounded Elevation Shadow Beneath Floating 3D Dish -->
+            <div class="w-28 sm:w-36 h-4 -mt-3 rounded-full bg-black/40 blur-md transition-all duration-500 group-hover:w-24 group-hover:bg-black/30 group-hover:blur-lg pointer-events-none"></div>
           </div>
 
           <!-- Bottom: Category Details & Badges -->
-          <div class="space-y-1.5 z-10">
+          <div class="relative z-10 space-y-1.5">
             <h3 
               class="font-serif font-black text-lg sm:text-2xl leading-tight tracking-tight drop-shadow-2xs line-clamp-2"
               :class="getCardStyle(cat.id).titleClass"
@@ -180,7 +112,7 @@
               </span>
 
               <span 
-                class="w-7 h-7 rounded-full flex items-center justify-center font-black text-xs shadow-2xs"
+                class="w-7 h-7 rounded-full flex items-center justify-center font-black text-xs shadow-2xs transition-transform duration-300 group-hover:translate-x-0.5"
                 :class="getCardStyle(cat.id).arrowClass"
               >
                 →
@@ -190,39 +122,49 @@
         </div>
       </div>
 
-      <!-- COLUMN 2 (Right Column - Offset Downwards by 36px to 48px - Image 2 Style!) -->
-      <div class="flex flex-col gap-3.5 sm:gap-4.5 pt-8 sm:pt-12">
+      <!-- COLUMN 2 (Right Column - Offset Downwards) -->
+      <div class="flex flex-col gap-8 sm:gap-10 pt-10 sm:pt-14">
         <div
-          v-for="cat in rightColCategories"
+          v-for="(cat, idx) in rightColCategories"
           :key="cat.id"
           @click="handleSelect(cat.id)"
-          class="relative cursor-pointer select-none rounded-[2rem] p-3.5 sm:p-5 flex flex-col justify-between transition-all duration-300 active:scale-95 shadow-md hover:shadow-xl hover:-translate-y-1 overflow-hidden"
+          class="group relative cursor-pointer select-none rounded-[2rem] p-3.5 sm:p-5 flex flex-col justify-between transition-all duration-300 active:scale-95 shadow-lg hover:shadow-2xl hover:-translate-y-1.5"
           :class="getCardStyle(cat.id).bgClass"
         >
-          <!-- Subtle Radial Glow Behind Food -->
-          <div class="absolute top-8 left-1/2 -translate-x-1/2 w-32 h-32 rounded-full bg-white/20 blur-xl pointer-events-none"></div>
+          <!-- Clipped Inner Background Layer -->
+          <div class="absolute inset-0 rounded-[2rem] overflow-hidden pointer-events-none">
+            <svg
+              viewBox="0 0 220 140"
+              class="absolute top-1 left-1/2 -translate-x-1/2 w-[96%] h-40 sm:h-48 opacity-25 transition-transform duration-500 group-hover:scale-105"
+              aria-hidden="true"
+            >
+              <path
+                :d="getBrushSplashPath(idx + 1)"
+                fill="currentColor"
+                class="text-white"
+              />
+            </svg>
+            <div class="absolute inset-0 rounded-[2rem] ring-1 ring-inset ring-white/25"></div>
+          </div>
 
-          <!-- Top: Large 4K Dish with UNIQUE ORGANIC SHAPE -->
-          <div class="relative w-full flex items-center justify-center pt-2 pb-3">
-            <div class="relative w-36 h-36 sm:w-44 sm:h-44 drop-shadow-xl transition-transform duration-500 hover:scale-105">
-              <div 
-                class="w-full h-full bg-stone-900/20 p-1"
-                :style="{ clipPath: getCategoryShape(cat.id) }"
-              >
-                <img
-                  :src="cat.heroImage"
-                  :alt="cat.name"
-                  class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-700"
-                  loading="eager"
-                  decoding="async"
-                  fetchpriority="high"
-                />
-              </div>
+          <!-- Top: Large Pop-Out No-Background 3D Dish Floating Off Screen -->
+          <div class="relative z-20 w-full flex flex-col items-center justify-center -mt-9 sm:-mt-12 pb-1.5">
+            <div class="relative w-40 h-40 sm:w-52 sm:h-52 flex items-center justify-center transition-transform duration-500 ease-out group-hover:-translate-y-2.5 group-hover:scale-110 group-hover:rotate-2">
+              <img
+                :src="cat.heroImage"
+                :alt="cat.name"
+                class="food-3d-pop w-full h-full object-contain"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              />
             </div>
+            <!-- Deep Grounded Elevation Shadow Beneath Floating 3D Dish -->
+            <div class="w-28 sm:w-36 h-4 -mt-3 rounded-full bg-black/40 blur-md transition-all duration-500 group-hover:w-24 group-hover:bg-black/30 group-hover:blur-lg pointer-events-none"></div>
           </div>
 
           <!-- Bottom: Category Details & Badges -->
-          <div class="space-y-1.5 z-10">
+          <div class="relative z-10 space-y-1.5">
             <h3 
               class="font-serif font-black text-lg sm:text-2xl leading-tight tracking-tight drop-shadow-2xs line-clamp-2"
               :class="getCardStyle(cat.id).titleClass"
@@ -247,7 +189,7 @@
               </span>
 
               <span 
-                class="w-7 h-7 rounded-full flex items-center justify-center font-black text-xs shadow-2xs"
+                class="w-7 h-7 rounded-full flex items-center justify-center font-black text-xs shadow-2xs transition-transform duration-300 group-hover:translate-x-0.5"
                 :class="getCardStyle(cat.id).arrowClass"
               >
                 →
@@ -276,7 +218,6 @@ function handleSelect(id: CategoryId) {
   openCategory(id)
 }
 
-// Split into Left & Right Columns for Staggered Masonry Layout (Image 2 Style)
 const leftColCategories = computed(() => {
   return displayedCategories.value.filter((_, idx) => idx % 2 === 0)
 })
@@ -285,33 +226,15 @@ const rightColCategories = computed(() => {
   return displayedCategories.value.filter((_, idx) => idx % 2 === 1)
 })
 
-// Unique Organic Cutout Shape for EACH Category (Image 2 Style: Cloud, Star8, Clover, Quatrefoil, Sunburst, Tulip)
-function getCategoryShape(id: string): string {
-  const shapes: Record<string, string> = {
-    pizza: 'url(#shape-cloud)',            // Wavy Cloud (Spaghetti in Image 2)
-    tajines: 'url(#shape-quatrefoil)',     // Moorish Quatrefoil Arch (Minestrone in Image 2)
-    grillades: 'url(#shape-star8)',        // 8-Point Star Flower (Lasagna in Image 2)
-    burgers: 'url(#shape-clover)',         // 4-Lobe Clover (Risotto in Image 2)
-    pates: 'url(#shape-star8)',            // 8-Point Star Flower (Lasagna in Image 2)
-    'entrees-froides': 'url(#shape-cloud)',// Wavy Cloud
-    poissons: 'url(#shape-sunburst)',      // 12-Point Sunburst (Arancini in Image 2)
-    tacos: 'url(#shape-clover)',
-    paninis: 'url(#shape-quatrefoil)',
-    crepes: 'url(#shape-tulip)',
-    gaufres: 'url(#shape-sunburst)',
-    glaces: 'url(#shape-star8)',
-    jus: 'url(#shape-clover)',
-    cocktails: 'url(#shape-sunburst)',
-    'boissons-chaudes': 'url(#shape-quatrefoil)',
-    desserts: 'url(#shape-tulip)',
-    supplements: 'url(#shape-cloud)',
-    'entrees-chaudes': 'url(#shape-star8)',
-    plats: 'url(#shape-clover)'
-  }
-  return shapes[id] || 'url(#shape-cloud)'
+function getBrushSplashPath(idx: number): string {
+  const splashes = [
+    'M 22 44 C 66 20, 152 14, 198 34 C 212 42, 206 64, 188 72 C 204 82, 198 106, 168 114 C 122 126, 56 124, 24 106 C 8 96, 14 78, 30 70 C 12 64, 10 50, 22 44 Z',
+    'M 30 32 C 84 14, 162 22, 196 44 C 210 54, 204 76, 186 84 C 198 96, 182 118, 146 122 C 98 126, 44 116, 20 96 C 8 84, 16 68, 34 62 C 16 54, 16 38, 30 32 Z',
+    'M 24 50 C 74 22, 148 16, 192 38 C 210 48, 206 72, 184 82 C 196 94, 180 114, 142 120 C 92 126, 48 118, 22 98 C 10 88, 14 70, 28 64 C 14 60, 12 56, 24 50 Z'
+  ]
+  return splashes[idx % splashes.length]
 }
 
-// Vibrant Colorful Category Styling (Exact Match to Image 2 Palette: Emerald, Violet, Coral, Amber, Blue, Orange)
 function getCardStyle(id: string) {
   const styles: Record<string, { 
     bgClass: string, 
@@ -321,16 +244,14 @@ function getCardStyle(id: string) {
     arrowClass: string,
     timeTag: string 
   }> = {
-    // 1. Emerald Green (Like Spaghetti in Image 3)
     pizza: {
-      bgClass: 'bg-gradient-to-br from-emerald-500 via-emerald-600 to-green-600 text-white shadow-emerald-950/20',
+      bgClass: 'bg-gradient-to-br from-emerald-500 via-emerald-600 to-green-700 text-white shadow-emerald-950/20',
       titleClass: 'text-white',
       subtitleClass: 'text-emerald-100',
       pillClass: 'bg-white/25 text-white border border-white/25',
       arrowClass: 'bg-white text-emerald-800',
       timeTag: '15 mins'
     },
-    // 2. Rich Purple / Violet (Like Lasagna in Image 3)
     tajines: {
       bgClass: 'bg-gradient-to-br from-purple-500 via-violet-600 to-purple-700 text-white shadow-purple-950/20',
       titleClass: 'text-white',
@@ -339,7 +260,6 @@ function getCardStyle(id: string) {
       arrowClass: 'bg-white text-purple-800',
       timeTag: '25 mins'
     },
-    // 3. Warm Golden Honey Yellow (Like Minestrone in Image 3)
     grillades: {
       bgClass: 'bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-500 text-stone-950 shadow-amber-950/20',
       titleClass: 'text-stone-950',
@@ -348,7 +268,6 @@ function getCardStyle(id: string) {
       arrowClass: 'bg-stone-950 text-white',
       timeTag: '20 mins'
     },
-    // 4. Coral Pink / Soft Red (Like Risotto in Image 3)
     plats: {
       bgClass: 'bg-gradient-to-br from-rose-400 via-rose-500 to-pink-600 text-white shadow-rose-950/20',
       titleClass: 'text-white',
@@ -357,7 +276,6 @@ function getCardStyle(id: string) {
       arrowClass: 'bg-white text-rose-800',
       timeTag: '20 mins'
     },
-    // 5. Sky Blue / Azure (Like Arancini in Image 3)
     burgers: {
       bgClass: 'bg-gradient-to-br from-sky-400 via-sky-500 to-blue-600 text-white shadow-sky-950/20',
       titleClass: 'text-white',
@@ -366,7 +284,6 @@ function getCardStyle(id: string) {
       arrowClass: 'bg-white text-blue-800',
       timeTag: '12 mins'
     },
-    // 6. Warm Terracotta / Tangerine Orange (Like Bruschetta in Image 3)
     pates: {
       bgClass: 'bg-gradient-to-br from-orange-400 via-orange-500 to-amber-600 text-white shadow-orange-950/20',
       titleClass: 'text-white',
@@ -382,6 +299,22 @@ function getCardStyle(id: string) {
       pillClass: 'bg-white/25 text-white border border-white/25',
       arrowClass: 'bg-white text-teal-800',
       timeTag: '10 mins'
+    },
+    'entrees-chaudes': {
+      bgClass: 'bg-gradient-to-br from-orange-500 via-red-500 to-amber-600 text-white',
+      titleClass: 'text-white',
+      subtitleClass: 'text-orange-100',
+      pillClass: 'bg-white/25 text-white border border-white/25',
+      arrowClass: 'bg-white text-orange-800',
+      timeTag: '15 mins'
+    },
+    supplements: {
+      bgClass: 'bg-gradient-to-br from-amber-400 via-yellow-500 to-orange-500 text-stone-950',
+      titleClass: 'text-stone-950',
+      subtitleClass: 'text-amber-950',
+      pillClass: 'bg-stone-950 text-amber-300',
+      arrowClass: 'bg-stone-950 text-white',
+      timeTag: '8 mins'
     },
     poissons: {
       bgClass: 'bg-gradient-to-br from-blue-500 via-indigo-600 to-blue-700 text-white',
@@ -455,6 +388,30 @@ function getCardStyle(id: string) {
       arrowClass: 'bg-white text-stone-900',
       timeTag: '5 mins'
     },
+    'soda-canette': {
+      bgClass: 'bg-gradient-to-br from-red-500 via-rose-600 to-red-700 text-white',
+      titleClass: 'text-white',
+      subtitleClass: 'text-red-100',
+      pillClass: 'bg-white/25 text-white border border-white/25',
+      arrowClass: 'bg-white text-red-700',
+      timeTag: '2 mins'
+    },
+    'eau-minerale': {
+      bgClass: 'bg-gradient-to-br from-sky-400 via-cyan-500 to-blue-600 text-white',
+      titleClass: 'text-white',
+      subtitleClass: 'text-sky-100',
+      pillClass: 'bg-white/25 text-white border border-white/25',
+      arrowClass: 'bg-white text-sky-800',
+      timeTag: '2 mins'
+    },
+    'menu-enfants': {
+      bgClass: 'bg-gradient-to-br from-pink-500 via-rose-500 to-orange-500 text-white',
+      titleClass: 'text-white',
+      subtitleClass: 'text-pink-100',
+      pillClass: 'bg-white/25 text-white border border-white/25',
+      arrowClass: 'bg-white text-rose-700',
+      timeTag: '12 mins'
+    },
     desserts: {
       bgClass: 'bg-gradient-to-br from-fuchsia-500 via-purple-600 to-indigo-700 text-white',
       titleClass: 'text-white',
@@ -475,3 +432,20 @@ function getCardStyle(id: string) {
   }
 }
 </script>
+
+<style scoped>
+.food-3d-pop {
+  filter:
+    drop-shadow(0 22px 18px rgba(0, 0, 0, 0.48))
+    drop-shadow(0 8px 10px rgba(0, 0, 0, 0.34))
+    drop-shadow(0 2px 3px rgba(0, 0, 0, 0.25));
+  transition: filter 0.4s ease;
+}
+
+.group:hover .food-3d-pop {
+  filter:
+    drop-shadow(0 30px 24px rgba(0, 0, 0, 0.52))
+    drop-shadow(0 12px 12px rgba(0, 0, 0, 0.36))
+    drop-shadow(0 3px 4px rgba(0, 0, 0, 0.25));
+}
+</style>

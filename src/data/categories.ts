@@ -68,7 +68,7 @@ export const categories: CategoryTheme[] = [
     section: 'restaurant',
     tagline: 'Recettes italiennes & sauces onctueuses',
     description: 'Spaghetti, penné, tagliatelles, linguini et lasagnes gratinées au four avec ricotta et parmesan.',
-    heroImage: 'https://images.unsplash.com/photo-1621996346565-e3d5d6281745?auto=format&fit=crop&w=1000&q=80',
+    heroImage: '/images/categories/pates.webp',
     accentColor: '#ea580c',
     secondaryColor: '#c2410c',
     startingPrice: 50
@@ -107,7 +107,7 @@ export const categories: CategoryTheme[] = [
     section: 'restaurant',
     tagline: 'Sauces, taktouka, zaalouk et frites',
     description: 'Portions d\'accompagnement pour agrémenter vos dégustations.',
-    heroImage: 'https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=1000&q=80',
+    heroImage: '/images/categories/supplements.webp',
     accentColor: '#eab308',
     secondaryColor: '#ca8a04',
     startingPrice: 2
@@ -269,7 +269,7 @@ export const categories: CategoryTheme[] = [
     section: 'cafeteria',
     tagline: 'Eau minérale plate & pétillante',
     description: 'Sidi Ali, Aïn Saïss, Bahia, Ciel ou eau gazeuse Oulmès bien fraîche.',
-    heroImage: 'https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=1000&q=80',
+    heroImage: '/images/categories/eau-minerale.webp',
     accentColor: '#0284c7',
     secondaryColor: '#0369a1',
     startingPrice: 4

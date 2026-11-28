@@ -1,0 +1,83 @@
+{
+  "pasta": [],
+  "steak": [],
+  "chicken": [
+    "https://pngimg.com/uploads/chicken/chicken_PNG2145.png",
+    "https://pngimg.com/uploads/chicken/small/chicken_PNG23606.png",
+    "https://pngimg.com/uploads/chicken/small/chicken_PNG2174.png",
+    "https://pngimg.com/uploads/chicken/small/chicken_PNG2173.png",
+    "https://pngimg.com/uploads/chicken/small/chicken_PNG2172.png",
+    "https://pngimg.com/uploads/chicken/small/chicken_PNG2171.png",
+    "https://pngimg.com/uploads/chicken/small/chicken_PNG2170.png",
+    "https://pngimg.com/uploads/chicken/small/chicken_PNG2169.png",
+    "https://pngimg.com/uploads/chicken/small/chicken_PNG2168.png"
+  ],
+  "fish": [
+    "https://pngimg.com/uploads/fish/fish_PNG25126.png",
+    "https://pngimg.com/uploads/fish/small/fish_PNG25176.png",
+    "https://pngimg.com/uploads/fish/small/fish_PNG25175.png",
+    "https://pngimg.com/uploads/fish/small/fish_PNG25174.png",
+    "https://pngimg.com/uploads/fish/small/fish_PNG25173.png",
+    "https://pngimg.com/uploads/fish/small/fish_PNG25172.png",
+    "https://pngimg.com/uploads/fish/small/fish_PNG25171.png",
+    "https://pngimg.com/uploads/fish/small/fish_PNG25170.png",
+    "https://pngimg.com/uploads/fish/small/fish_PNG25169.png"
+  ],
+  "salad": [
+    "https://pngimg.com/uploads/salad/salad_PNG2818.png",
+    "https://pngimg.com/uploads/salad/small/salad_PNG2819.png",
+    "https://pngimg.com/uploads/salad/small/salad_PNG2817.png",
+    "https://pngimg.com/uploads/salad/small/salad_PNG2816.png",
+    "https://pngimg.com/uploads/salad/small/salad_PNG2815.png",
+    "https://pngimg.com/uploads/salad/small/salad_PNG2814.png",
+    "https://pngimg.com/uploads/salad/small/salad_PNG2813.png",
+    "https://pngimg.com/uploads/salad/small/salad_PNG2812.png",
+    "https://pngimg.com/uploads/salad/small/salad_PNG2811.png"
+  ],
+  "sandwich": [],
+  "waffle": [],
+  "pancake": [
+    "https://pngimg.com/uploads/cat/cat_PNG98.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115421.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115420.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115419.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115418.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115416.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115414.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115412.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115411.png"
+  ],
+  "ice_cream": [
+    "https://pngimg.com/uploads/ice_cream/ice_cream_PNG5103.png",
+    "https://pngimg.com/uploads/ice_cream/small/ice_cream_PNG98228.png",
+    "https://pngimg.com/uploads/ice_cream/small/ice_cream_PNG98227.png",
+    "https://pngimg.com/uploads/ice_cream/small/ice_cream_PNG98226.png",
+    "https://pngimg.com/uploads/ice_cream/small/ice_cream_PNG98225.png",
+    "https://pngimg.com/uploads/ice_cream/small/ice_cream_PNG98224.png",
+    "https://pngimg.com/uploads/ice_cream/small/ice_cream_PNG98223.png",
+    "https://pngimg.com/uploads/ice_cream/small/ice_cream_PNG98222.png",
+    "https://pngimg.com/uploads/ice_cream/small/ice_cream_PNG98221.png"
+  ],
+  "juice": [
+    "https://pngimg.com/uploads/juice/juice_PNG7174.png",
+    "https://pngimg.com/uploads/juice/small/juice_PNG7193.png",
+    "https://pngimg.com/uploads/juice/small/juice_PNG7192.png",
+    "https://pngimg.com/uploads/juice/small/juice_PNG7191.png",
+    "https://pngimg.com/uploads/juice/small/juice_PNG7190.png",
+    "https://pngimg.com/uploads/juice/small/juice_PNG7189.png",
+    "https://pngimg.com/uploads/juice/small/juice_PNG7188.png",
+    "https://pngimg.com/uploads/juice/small/juice_PNG7187.png",
+    "https://pngimg.com/uploads/juice/small/juice_PNG7186.png"
+  ],
+  "cocktail": [
+    "https://pngimg.com/uploads/cat/cat_PNG114.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115421.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115420.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115419.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115418.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115416.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115414.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115412.png",
+    "https://pngimg.com/uploads/cat/small/cat_PNG115411.png"
+  ]
+}
